@@ -1,0 +1,114 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f5f7fa;
+}
+
+/* Header */
+header {
+  background-color: #2c3e50;
+  color: white;
+  text-align: center;
+  padding: 25px 15px;
+}
+
+/* Navigation */
+nav {
+  background-color: #34495e;
+  text-align: center;
+  padding: 12px;
+}
+
+nav a {
+  color: #ecf0f1;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 17px;
+}
+
+nav a:hover {
+  color: #1abc9c;
+}
+
+/* Main container */
+.container {
+  width: 85%;
+  margin: 30px auto;
+}
+
+/* Card sections */
+.card {
+  background-color: white;
+  padding: 25px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  border-left: 5px solid #1abc9c;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Section headings */
+h2 {
+  color: #2c3e50;
+}
+
+/* Lists */
+ul {
+  color: #555;
+  line-height: 1.8;
+}
+
+/* Paragraph text */
+p {
+  color: #444;
+  line-height: 1.6;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 18px;
+  background-color: #1abc9c;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.btn:hover {
+  background-color: #16a085;
+}
+
+/* Dark mode styles */
+.dark {
+  background-color: #1e1e1e;
+  color: white;
+}
+
+.dark header {
+  background-color: #111;
+}
+
+.dark nav {
+  background-color: #222;
+}
+
+.dark .card {
+  background-color: #2c2c2c;
+  color: white;
+}
+
+.dark p,
+.dark ul,
+.dark h2 {
+  color: #e0e0e0;
+}
+
+/* Typing animation text */
+#typing {
+  color: #ecf0f1;
+  font-size: 20px;
+  font-weight: bold;
+  min-height: 24px;
+}
